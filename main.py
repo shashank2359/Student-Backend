@@ -22,6 +22,11 @@ connection = psycopg2.connect(os.getenv("DATABASE_URL"))
 
 cursor = connection.cursor()
 
+#Home route to check if the API is running
+@app.get("/")
+def home():
+    return {"message": "Student Management API is running"}
+
 #Validation for student data coming from the frontend
 class Student(BaseModel):
     id: int = None
