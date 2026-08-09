@@ -12,7 +12,7 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],             # Allow all origins
-    allow_credentials=True,          # Support cookies/auth headers
+    allow_credentials=False,          # Support cookies/auth headers
     allow_methods=["*"],             # Allow all HTTP methods (GET, POST, etc.)
     allow_headers=["*"],             # Allow all headers
 )
